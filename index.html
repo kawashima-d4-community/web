@@ -12,7 +12,7 @@
 <meta charset="utf-8"/>
 <meta content="width=device-width, initial-scale=1" name="viewport"/>
 <meta content="2026-12-15" name="last-modified"/>
-<meta content="20261215_president_x_design_fix_v40" name="d4-site-version"/>
+<meta content="20261215_president_x_design_fix_v41" name="d4-site-version"/>
 <title>川島第四町内会｜川島第四一致団結・横浜市保土ヶ谷区東川島町の町内会</title>
 <meta content="川島第四町内会（横浜市保土ヶ谷区東川島町）の公式ホームページです。地域のお知らせ、行事予定、防災・防犯情報、暮らしの案内などを掲載しています。" name="description"/>
 <meta content="川島第四町内会, 川島第四一致団結, 一致団結, 川島第4町内会, 横浜市, 保土ヶ谷区, 東川島町, 横浜市保土ヶ谷区東川島町1番地より21番地までの区域, 町内会, 自治会, 川島東部連合町内会, 地区防災計画, 防災, 防犯, 子ども会, さわやか清掃, 町内会費, ごみ出し, 資源回収, 消防団, 保土ヶ谷消防団, 第四分団第１班, 横浜レンジャー, 開港ワイン, 鈴木萌花, moe☆moe, 一日警察署長, 保土ケ谷警察署, 防犯キャンペーン, 星川駅" name="keywords"/>
@@ -3418,6 +3418,10 @@
     }
     /* アンカー移動時に固定ヘッダーへ見出しが隠れないようにする */
     section[id] { scroll-margin-top: 120px; }
+    @media (max-width: 1100px) {
+      /* 中幅ではヘッダーが縦に伸びるため、余白を広げる */
+      section[id] { scroll-margin-top: 215px; }
+    }
     /* タイムライン枠を広げ、一度に見える投稿を増やす */
     .president-x-widget-frame { max-height: 780px; }
     @media (max-width: 760px) {
