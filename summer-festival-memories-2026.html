@@ -43,6 +43,17 @@ footer{padding:28px 0 38px;color:#5e7183;font-size:13px;text-align:center}
   gtag('js', new Date());
   gtag('config', 'G-FEX7JP4M1Z');
 </script>
+
+<style>
+/* ヘッダー共通調整（2026-12-15）：中幅でサイト名が縦に折り返す問題への対処 */
+.brand { flex: 0 0 auto; }
+.brand > span:last-child { white-space: nowrap; }
+.brand > span:last-child small { white-space: normal; }
+@media (max-width: 560px) {
+  .brand { flex: 1 1 auto; }
+  .brand > span:last-child { white-space: normal; }
+}
+</style>
 </head>
 <body>
 <header><div class="container nav"><a class="brand" href="./index.html"><img alt="川島第四町内会" src="./d4-mark2.png"/><span>川島第四町内会<small>2026 SUMMER FESTIVAL MEMORIES</small></span></a><nav class="navlinks"><a href="./summer-festival.html">夏祭り特設サイト</a><a href="./index.html">ホームへ</a></nav></div></header>

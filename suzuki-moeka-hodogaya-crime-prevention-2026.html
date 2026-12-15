@@ -76,6 +76,17 @@
     .profile{padding:26px;background:#fff;border:1px solid var(--line);border-radius:28px;box-shadow:0 12px 30px rgba(14,86,140,.08)}.profile-grid{display:grid;grid-template-columns:1fr 1fr;gap:18px}.profile-box{padding:18px;border-radius:20px;background:#f9fdff;border:1px solid var(--line)}.profile-box h3{margin:0 0 8px;font-size:19px}.profile-box p,.profile-box li{color:var(--muted);font-weight:750}.profile-box ul{padding-left:1.2em;margin:8px 0 0}.as1-note{margin-top:16px;padding:15px;border-left:5px solid var(--blue);background:#eef9ff;border-radius:15px;color:var(--ink);font-weight:850}.links{display:flex;flex-wrap:wrap;gap:10px;margin-top:18px}.button{display:inline-flex;align-items:center;justify-content:center;min-height:44px;padding:9px 17px;border-radius:999px;font-weight:1000;border:1px solid transparent}.primary{background:var(--blue);color:#fff}.primary:hover{background:var(--blue-dark)}.secondary{background:#fff;border-color:var(--line);color:var(--blue-dark)}.notice{padding:18px;border-radius:20px;background:#fffbe8;border:1px solid #eedb84;color:#66551c;font-weight:800}footer{margin-top:36px;padding:28px 0;background:#0f2940;color:rgba(255,255,255,.84);font-size:13px}.footer-inner{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
     @media(max-width:760px){.nav{flex-direction:column;align-items:flex-start;padding:8px 0}.nav-links{width:100%;overflow:auto;flex-wrap:nowrap}.event-card,.profile-grid{grid-template-columns:1fr}.event-card,.profile{padding:18px}.facts{grid-template-columns:1fr}.button{width:100%}}
   </style>
+
+<style>
+/* ヘッダー共通調整（2026-12-15）：中幅でサイト名が縦に折り返す問題への対処 */
+.brand { flex: 0 0 auto; }
+.brand > span:last-child { white-space: nowrap; }
+.brand > span:last-child small { white-space: normal; }
+@media (max-width: 560px) {
+  .brand { flex: 1 1 auto; }
+  .brand > span:last-child { white-space: normal; }
+}
+</style>
 </head>
 <body>
 <header>

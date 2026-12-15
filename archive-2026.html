@@ -22,6 +22,17 @@ header{background:rgba(255,255,255,.96);border-bottom:1px solid var(--border);po
 footer{margin-top:24px;padding:30px 0;border-top:1px solid var(--border);color:var(--muted);font-size:13px}
 @media(max-width:760px){.archive-grid{grid-template-columns:1fr}.photo-grid{grid-template-columns:1fr 1fr}.actions .button{width:100%}.month-head{align-items:start;flex-direction:column}}
 </style>
+
+<style>
+/* ヘッダー共通調整（2026-12-15）：中幅でサイト名が縦に折り返す問題への対処 */
+.brand { flex: 0 0 auto; }
+.brand > span:last-child { white-space: nowrap; }
+.brand > span:last-child small { white-space: normal; }
+@media (max-width: 560px) {
+  .brand { flex: 1 1 auto; }
+  .brand > span:last-child { white-space: normal; }
+}
+</style>
 </head>
 <body>
 <header><div class="container nav"><a class="brand" href="./index.html">川島第四町内会</a><a class="back" href="./events.html">行事予定へ戻る</a></div></header>

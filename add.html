@@ -47,6 +47,17 @@
       });
     });
   </script>
+
+<style>
+/* ヘッダー共通調整（2026-12-15）：中幅でサイト名が縦に折り返す問題への対処 */
+.brand { flex: 0 0 auto; }
+.brand > span:last-child { white-space: nowrap; }
+.brand > span:last-child small { white-space: normal; }
+@media (max-width: 560px) {
+  .brand { flex: 1 1 auto; }
+  .brand > span:last-child { white-space: normal; }
+}
+</style>
 </head>
 <body>
   <header><div class="container nav"><a class="brand" href="./index.html"><span class="brand-mark"><img src="./d4-mark2.png" alt="川島第四町内会ロゴ" /></span><span>管理者用ダッシュボード<small>川島第四町内会ホームページ</small></span></a><a class="button" href="./index.html">ホームページへ戻る</a></div></header>
